@@ -1,0 +1,20 @@
+\# WordPress core
+/wp-admin/
+/wp-includes/
+/*.php
+
+# Environment specific
+wp-config.php
+.htaccess
+
+# Uploads
+/wp-content/uploads/
+
+# Cache & logs
+/wp-content/cache/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
